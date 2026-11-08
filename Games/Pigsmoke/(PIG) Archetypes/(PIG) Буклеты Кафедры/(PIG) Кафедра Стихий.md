@@ -1,4 +1,6 @@
-#PIG  #Archetypes #Mage 
+#PIG  #Archetypes #Mage #Companion 
+
+# Кафедра Стихий
 
 *Выберите Специализацию: \_\_\_\_\_\_\_\_\_\_\_\_*
 ## Вопросы

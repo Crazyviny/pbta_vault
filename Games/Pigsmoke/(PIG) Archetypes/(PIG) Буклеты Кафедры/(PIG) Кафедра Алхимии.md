@@ -1,5 +1,6 @@
-#PIG  #Archetypes #Mage #Technic #Hi-tech #Wealthy 
+#PIG  #Archetypes #Mage #Technic #Hacker #Wealthy #Companion 
 
+# Кафедра Алхимии
 ## Вопросы
 * Кого бесит, что ваши эксперименты  дорого обходятся кафедре?  
 * Кто из ваших учеников откровенно  жульничает? Почему вы ему это  позволяете?  

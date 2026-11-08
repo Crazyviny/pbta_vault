@@ -1,5 +1,6 @@
-#PIG  #Archetypes #Mage #Familiar #Wilderlander #Animalism #Manipulator 
+#PIG  #Archetypes #Mage #Familiar #Wilderlander #Animalism #Manipulator #Companion 
 
+# Кафедра Параветеринарной Медицины
 ## Вопросы
 * Какое из существ, за которое вы  отвечаете, болеет?  
 * Какое из существ, за которое вы  отвечаете, сбежало?  

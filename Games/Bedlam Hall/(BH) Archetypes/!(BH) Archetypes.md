@@ -1,4 +1,4 @@
-#BH #Archetypes #Stats #Moves #Situation #Meta_currency 
+#BH #Stats #Meta_currency
 
 ## Общее для всех архетипов 
 
