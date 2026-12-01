@@ -1,5 +1,6 @@
 #PIG  #Games #Preface #Urban_fantasy #University #Burocracy #Magic
 
+*Дата выхода: 2017*
 ## О чем
 Университет чародейства и волшебства
 

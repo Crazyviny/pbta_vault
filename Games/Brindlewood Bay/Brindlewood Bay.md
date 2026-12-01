@@ -1,5 +1,6 @@
 #BB  #Games #Preface #Cordova #Detective #Mistic #Mission_based #Cooperative
 
+*Дата выхода: 2020 (расширенное издание Kickstarter Edition — 2022)*
 ## О чем
 Пожилые тетушки расследуют убийства в причудливом городке в Новой Англии
 

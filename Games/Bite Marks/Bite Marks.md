@@ -1,5 +1,6 @@
 #BM  #Games #Preface #Urban_fantasy #Drama #PVP #Cooperative
 
+*Дата выхода: 2019*
 ## О чем
 Игра о жизни и конфликтах в стае оборотней.
 ## Описание

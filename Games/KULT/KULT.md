@@ -1,5 +1,6 @@
 #KT #Games #Preface #Horror 
 
+*Дата выхода: кикстартер 2016 (KULT: Divinity Lost — 2018)*
 ## О чем
 Хоррор в современном мире
 

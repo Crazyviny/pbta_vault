@@ -1,5 +1,6 @@
 #MW #Preface #Games #Action #Horror #Mission_based #Filmmaking #Cooperative
 
+*Дата выхода: 2012 (Revised Edition — 2015; расширенное издание в твёрдом переплёте — 2023)*
 ## О чем
 Экшн-хоррор про охотников на сверхъестественное
 

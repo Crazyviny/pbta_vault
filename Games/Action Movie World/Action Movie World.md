@@ -1,5 +1,6 @@
 #AM #Games #Preface #Action #Filmmaking #Cooperative
 
+*Дата выхода: 2015*
 ## О чем
 Кинобоевики времен VHS касcет
 

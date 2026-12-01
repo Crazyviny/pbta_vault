@@ -1,5 +1,6 @@
 #KOF #Games #Preface #Spaceopera #Sci-fi
 
+*Дата выхода: 2021*
 ## О чем
 Звездные воины
 

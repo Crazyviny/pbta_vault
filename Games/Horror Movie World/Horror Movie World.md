@@ -1,5 +1,6 @@
 #HMW  #Games #Preface #Oneshot #Horror #Filmmaking
 
+*Дата выхода: 2019*
 ## О чем
 Игра о съёмках собственного фильма ужасов.
 

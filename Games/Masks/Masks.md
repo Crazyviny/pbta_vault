@@ -1,5 +1,6 @@
 #MA #Preface #Games #Superheroes #Teen_drama #Cooperative
 
+*Дата выхода: кикстартер 2015 (полная версия — 2016)*
 ## О чем
 Подростковая супергероика
 

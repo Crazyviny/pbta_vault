@@ -1,5 +1,6 @@
 #PP #Preface #Games #Soap_opera #Filmmaking #Melodrama
 
+*Дата выхода: 2017 (Ashcan Edition; полная версия — 2023)*
 ## О чем
 Мыльная опера
 

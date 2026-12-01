@@ -1,5 +1,6 @@
 #LS  #Games #Preface #PP #Soap_opera #Filmmaking #Melodrama
 
+*Дата выхода: 2020 (Writers’ Room Edition — 2025)*
 ## О чем
 Мыльная опера
 

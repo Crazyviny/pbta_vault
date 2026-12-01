@@ -1,4 +1,5 @@
 #TB  #Games #Preface #Detective #Mistic #Horror #Cordova #Mission_based
+*Дата выхода: 2021 (расширенное издание, PDF — 2025)*
 ## О чем
 Мистический детектив в викторианском Лондоне
 

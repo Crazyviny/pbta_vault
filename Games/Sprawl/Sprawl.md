@@ -1,4 +1,5 @@
 #SP #Games #Preface #Cyberpunk #Sci-fi #Mission_based #Action 
+*Дата выхода: 2012 (альфа-версия; полная версия — 2016)*
 ## О чем
 Киберпанк про миссии наёмников
 
