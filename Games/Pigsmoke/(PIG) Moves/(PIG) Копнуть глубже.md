@@ -1,4 +1,4 @@
-#PIG #Moves #Basic #Investigation #Boss 
+#PIG #Moves #Basic #Investigation
 ### Копнуть глубже 
 ***(ДЛИТЕЛЬНОЕ ДЕЙСТВИЕ)***
 
