@@ -4,7 +4,7 @@
 
 | Название                                                                                  | Жанр и теги                                                                                                                | Год                 |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| [[Action Movie World]]                                                                    | Боевик, киносимулятор<br><small>#AM #Action #Filmmaking #Cooperative</small>                                               | <small>2015</small> |
+| [[Action Movie World]]<br>Мир кинобоевиков                                                | Боевик, киносимулятор<br><small>#AM #Action #Filmmaking #Cooperative</small>                                               | <small>2015</small> |
 | <nobr>[[Apocalypse World 1e]] и [[Apocalypse World 2e\|2e]]</nobr><br>Постапокалипсис<br> | Постапокалипсис.<br><small>#AW1 #AW2 #Post_apocalypse</small>                                                              | <small>2010</small> |
 | [[Bedlam Hall]]                                                                           | Черная комедия, трэшь-хоррор.<br><small>#BH #Comedy #Mistic #Horror #PVP_game</small>                                      | <small>2017</small> |
 | [[Bite Marks]]<br>Следы укусов                                                            | Городское фэнтези, драма про семью оборотней.<br><small>#BM #Urban_fantasy #Drama #PVP_game #Cooperative</small>           | <small>2019</small> |
@@ -40,7 +40,7 @@
 | [[Western Horror]]                                                                        | Дикий Запад, мистика.<br><small>#WH #Western #Mistic #Oneshot</small>                                                      | <small>2021</small> |
 | [[Аристократия]]                                                                          | Политика.<br><small>#AR #Politics #Historical</small>                                                                      | <small>2024</small> |
 | [[Грань Вселенной 3e]]                                                                    | Космоопера.<br><small>#EU3 #Spaceopera #Sci-fi</small>                                                                     | <small>2022</small> |
-| [[Плащи и Пистоли]]                                                                       | Стимпанк, мистика, городское фэнтези.<br><small>#CNP #Steampunk #Mistic #Urban_fantasy</small>                             |                     |
+| [[Плащи и Пистоли]]                                                                       | Стимпанк, мистика, городское фэнтези.<br><small>#CNP #Steampunk #Mistic #Urban_fantasy</small>                             | <small>2020</small> |
 | [[Поцелуй Вампира]]                                                                       | Симулятор мелодрамы о вампирах.<br><small>#VK #Filmmaking #Melodrama</small>                                               | <small>2022</small> |
 | [[Путь к особой цели]]                                                                    | Классическое фэнтези.<br><small>#PAP #Fantasy #Magic #Cooperative</small>                                                  | <small>2021</small> |
 ## Смотрите также
